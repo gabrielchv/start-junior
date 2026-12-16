@@ -13,14 +13,14 @@ function tabFromHash(hash: string): TabId {
 }
 
 const TABS: Array<{ id: TabId; label: string; short: string }> = [
-  { id: 'guia', label: 'Guia do júnior', short: 'Guia' },
+  { id: 'guia', label: 'Guia', short: 'Guia' },
   { id: 'analisador', label: 'Analisador de vaga', short: 'Analisador' },
   { id: 'candidaturas', label: 'Minhas candidaturas', short: 'Candidaturas' },
 ]
 
 const TAB_COPY: Record<TabId, { title: string; description: string }> = {
   guia: {
-    title: 'Guia do júnior',
+    title: 'Guia',
     description:
       'Sete blocos objetivos: portfólio, currículo, LinkedIn, onde procurar, entrevista, rotina semanal e sinais de alerta. Marque o que já fez — o progresso fica salvo no seu navegador.',
   },
@@ -89,11 +89,11 @@ export default function App() {
       <main id="conteudo" className="shell">
         {tab === 'guia' && (
           <section className="hero" id="topo">
-            <p className="eyebrow">Primeira vaga em tecnologia, com método</p>
+            <p className="eyebrow">Busca de vagas em tecnologia, com método</p>
             <h1>
-              Seu primeiro emprego em tech,
+              Sua busca de vagas em tech,
               <br />
-              sem depender da sorte.
+              organizada de ponta a ponta.
             </h1>
             <p className="hero__lead">
               Um guia direto e três ferramentas que rodam inteiras no seu navegador: o que fazer antes de aplicar,

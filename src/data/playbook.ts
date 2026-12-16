@@ -18,7 +18,7 @@ export const PLAYBOOK: PlaybookSection[] = [
     icon: '01',
     title: 'GitHub e portfólio',
     intro:
-      'Para júnior, projeto pessoal é experiência de trabalho. Três projetos bem acabados dizem mais do que trinta exercícios soltos.',
+      'Projeto pessoal conta como experiência de trabalho. Três projetos bem acabados dizem mais do que trinta exercícios soltos.',
     items: [
       { id: 'portfolio-depth', text: 'Tenha 1 ou 2 projetos que você consiga explicar linha a linha — profundidade vence quantidade.' },
       { id: 'portfolio-readme', text: 'Cada repositório tem README com: o que faz, como rodar, tecnologias e uma captura de tela ou GIF.' },
